@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 44 | 18 |
+| 45 | 18 |
 
 ---
 
@@ -22,14 +22,14 @@
 - [dp](#dp) (6)
 - [dsu](#dsu) (2)
 - [graphs](#graphs) (3)
-- [greedy](#greedy) (24)
-- [implementation](#implementation) (11)
+- [greedy](#greedy) (25)
+- [implementation](#implementation) (12)
 - [math](#math) (14)
 - [number theory](#number-theory) (2)
-- [sortings](#sortings) (6)
-- [strings](#strings) (6)
+- [sortings](#sortings) (7)
+- [strings](#strings) (7)
 - [trees](#trees) (2)
-- [two pointers](#two-pointers) (1)
+- [two pointers](#two-pointers) (2)
 
 ---
 
@@ -134,6 +134,7 @@
 |---|---------|------------|----------|
 | 1046C | [Space Formula](https://codeforces.com/contest/1046/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1046/C%20-%20Space%20Formula/solution.cpp) |
 | 1236C | [Labs](https://codeforces.com/contest/1236/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1236/C%20-%20Labs/solution.cpp) |
+| 1257C | [Dominated Subarray](https://codeforces.com/contest/1257/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1257/C%20-%20Dominated%20Subarray/solution.cpp) |
 | 1266C | [Diverse Matrix](https://codeforces.com/contest/1266/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1266/C%20-%20Diverse%20Matrix/solution.cpp) |
 | 1271B | [Blocks](https://codeforces.com/contest/1271/problem/B) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1271/B%20-%20Blocks/solution.cpp) |
 | 1276A | [As Simple as One and Two](https://codeforces.com/contest/1276/problem/A) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1276/A%20-%20As%20Simple%20as%20One%20and%20Two/solution.cpp) |
@@ -163,6 +164,7 @@
 |---|---------|------------|----------|
 | 234C | [Weather](https://codeforces.com/contest/234/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/234/C%20-%20Weather/solution.cpp) |
 | 1236C | [Labs](https://codeforces.com/contest/1236/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1236/C%20-%20Labs/solution.cpp) |
+| 1257C | [Dominated Subarray](https://codeforces.com/contest/1257/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1257/C%20-%20Dominated%20Subarray/solution.cpp) |
 | 1285B | [Just Eat It!](https://codeforces.com/contest/1285/problem/B) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1285/B%20-%20Just%20Eat%20It!/solution.cpp) |
 | 1422B | [Nice Matrix](https://codeforces.com/contest/1422/problem/B) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1422/B%20-%20Nice%20Matrix/solution.cpp) |
 | 1556B | [Take Your Places!](https://codeforces.com/contest/1556/problem/B) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1556/B%20-%20Take%20Your%20Places!/solution.cpp) |
@@ -203,6 +205,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1257C | [Dominated Subarray](https://codeforces.com/contest/1257/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1257/C%20-%20Dominated%20Subarray/solution.cpp) |
 | 1443B | [Saving the City](https://codeforces.com/contest/1443/problem/B) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1443/B%20-%20Saving%20the%20City/solution.cpp) |
 | 1530C | [Pursuit](https://codeforces.com/contest/1530/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1530/C%20-%20Pursuit/solution.cpp) |
 | 1857D | [Strong Vertices](https://codeforces.com/contest/1857/problem/D) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1857/D%20-%20Strong%20Vertices/solution.cpp) |
@@ -214,6 +217,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1257C | [Dominated Subarray](https://codeforces.com/contest/1257/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1257/C%20-%20Dominated%20Subarray/solution.cpp) |
 | 1536B | [Prinzessin der Verurteilung](https://codeforces.com/contest/1536/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1536/B%20-%20Prinzessin%20der%20Verurteilung/solution.cpp) |
 | 1735C | [Phase Shift](https://codeforces.com/contest/1735/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1735/C%20-%20Phase%20Shift/solution.cpp) |
 | 2048C | [Kevin and Binary Strings](https://codeforces.com/contest/2048/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/2048/C%20-%20Kevin%20and%20Binary%20Strings/solution.cpp) |
@@ -232,6 +236,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1257C | [Dominated Subarray](https://codeforces.com/contest/1257/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1257/C%20-%20Dominated%20Subarray/solution.cpp) |
 | 2112C | [Coloring Game](https://codeforces.com/contest/2112/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/2112/C%20-%20Coloring%20Game/solution.cpp) |
 
 ---
