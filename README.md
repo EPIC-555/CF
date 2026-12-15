@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 49 | 19 |
+| 50 | 19 |
 
 ---
 
@@ -23,12 +23,12 @@
 - [dsu](#dsu) (2)
 - [graphs](#graphs) (4)
 - [greedy](#greedy) (27)
-- [implementation](#implementation) (14)
+- [implementation](#implementation) (15)
 - [math](#math) (16)
 - [number theory](#number-theory) (2)
 - [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (8)
-- [strings](#strings) (8)
+- [strings](#strings) (9)
 - [trees](#trees) (2)
 - [two pointers](#two-pointers) (3)
 
@@ -171,6 +171,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 234C | [Weather](https://codeforces.com/contest/234/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/234/C%20-%20Weather/solution.cpp) |
+| 1194C | [From S To T](https://codeforces.com/contest/1194/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1194/C%20-%20From%20S%20To%20T/solution.cpp) |
 | 1236C | [Labs](https://codeforces.com/contest/1236/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1236/C%20-%20Labs/solution.cpp) |
 | 1257C | [Dominated Subarray](https://codeforces.com/contest/1257/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1257/C%20-%20Dominated%20Subarray/solution.cpp) |
 | 1285B | [Just Eat It!](https://codeforces.com/contest/1285/problem/B) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1285/B%20-%20Just%20Eat%20It!/solution.cpp) |
@@ -236,6 +237,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1194C | [From S To T](https://codeforces.com/contest/1194/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1194/C%20-%20From%20S%20To%20T/solution.cpp) |
 | 1257C | [Dominated Subarray](https://codeforces.com/contest/1257/problem/C) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1257/C%20-%20Dominated%20Subarray/solution.cpp) |
 | 1536B | [Prinzessin der Verurteilung](https://codeforces.com/contest/1536/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1536/B%20-%20Prinzessin%20der%20Verurteilung/solution.cpp) |
 | 1735C | [Phase Shift](https://codeforces.com/contest/1735/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/1735/C%20-%20Phase%20Shift/solution.cpp) |
