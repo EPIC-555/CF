@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 62 | 21 |
+| 63 | 21 |
 
 ---
 
@@ -15,7 +15,7 @@
 - [Uncategorized](#uncategorized) (6)
 - [binary search](#binary-search) (4)
 - [bitmasks](#bitmasks) (4)
-- [brute force](#brute-force) (11)
+- [brute force](#brute-force) (12)
 - [constructive algorithms](#constructive-algorithms) (15)
 - [data structures](#data-structures) (6)
 - [dfs and similar](#dfs-and-similar) (3)
@@ -25,7 +25,7 @@
 - [geometry](#geometry) (1)
 - [graphs](#graphs) (4)
 - [greedy](#greedy) (35)
-- [implementation](#implementation) (18)
+- [implementation](#implementation) (19)
 - [math](#math) (20)
 - [number theory](#number-theory) (3)
 - [shortest paths](#shortest-paths) (1)
@@ -80,6 +80,7 @@
 | 2112C | [Coloring Game](https://codeforces.com/contest/2112/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/2112/C%20-%20Coloring%20Game/solution.cpp) |
 | 2249A | [Rank Subsequence](https://codeforces.com/contest/2249/problem/A) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/2249/A%20-%20Rank%20Subsequence/solution.cpp) |
 | 2267B | [Fashionable Array](https://codeforces.com/contest/2267/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/2267/B%20-%20Fashionable%20Array/solution.cpp) |
+| 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
 
 ### constructive algorithms
 
@@ -223,6 +224,7 @@
 | 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.cpp) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
+| 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/EPIC-555/CF/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
 
 ### math
 
